@@ -1,6 +1,11 @@
-Hi, I'm Russell. I'm a software engineer at Filecoin, where I build tools for storing and retrieving data. I maintain [filecoin-pin](https://github.com/filecoin-project/filecoin-pin).
+Hi, I'm Russell. I'm a software engineer at Filecoin, where I build and maintain the tools developers use to store and retrieve data:
 
-Fifteen years of shipping software people rely on:
+- [filecoin-pin](https://github.com/filecoin-project/filecoin-pin): pins IPFS content onto Filecoin.
+- [dealbot](https://github.com/FilOzone/dealbot): continuously tests storage providers, so the network knows which ones are dependable.
+- [ipfs2foc](https://github.com/FilOzone/ipfs2foc): moves already-pinned IPFS data onto Filecoin.
+- The [Filecoin Pay explorer](https://github.com/FilOzone/filecoin-pay-explorer), and contributions to [synapse-sdk](https://github.com/FilOzone/synapse-sdk).
+
+Before that, fifteen years of shipping software people rely on:
 
 - **IPFS** (Interplanetary Shipyard and Protocol Labs): maintained 20+ open-source libraries and apps, including [js-libp2p](https://github.com/libp2p/js-libp2p) and [helia-verified-fetch](https://github.com/ipfs/helia-verified-fetch), and built [inbrowser.link](https://inbrowser.link), an IPFS gateway that runs in your browser and serves millions of requests a day.
 - **AWS**: led the team that kept the SageMaker console at 99.999% availability, and interviewed as an Amazon Bar Raiser.
