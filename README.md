@@ -1,7 +1,7 @@
-Hi, I'm Russell. I'm a software engineer at Filecoin, where I build and maintain the tools developers use to store and retrieve data:
+Hi, I'm Russell. I'm a software engineer at Filecoin, on the FilOz team (FilOzone on GitHub). I build and maintain the tools developers use to store and retrieve data:
 
 - [filecoin-pin](https://github.com/filecoin-project/filecoin-pin): pins IPFS content onto Filecoin.
-- [dealbot](https://github.com/FilOzone/dealbot): continuously tests storage providers, so the network knows which ones are dependable.
+- [dealbot](https://github.com/FilOzone/dealbot): continuously measures how well storage providers store and serve data.
 - [ipfs2foc](https://github.com/FilOzone/ipfs2foc): moves already-pinned IPFS data onto Filecoin.
 - The [Filecoin Pay explorer](https://github.com/FilOzone/filecoin-pay-explorer), and contributions to [synapse-sdk](https://github.com/FilOzone/synapse-sdk).
 
