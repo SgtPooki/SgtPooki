@@ -13,3 +13,5 @@ Before that, fifteen years of shipping software people rely on:
 - **U.S. Air Force**: airborne electronics.
 
 Reach me by direct message on [Bluesky](https://bsky.app/profile/sgtpooki.com). Also on [LinkedIn](https://www.linkedin.com/in/russelldempsey/) and [X](https://x.com/SgtPooki).
+
+More about me at [sgtpooki.com](https://sgtpooki.com). Working with me on Filecoin: [sgtpooki.com/work](https://sgtpooki.com/work).
